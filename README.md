@@ -9,7 +9,7 @@ Hello, I'm Wes Cutler
 ## Additional Information 
 I'm a two‑time business owner turned data science grad student (top‑20 program). I went back to school to learn what I couldn't teach myself: statistics, machine learning, and building software at scale.
 
-One semester in, I've built a 50,000‑line AI platform that makes predictions and being architected to deploy at the enterprise level. It uses multi‑brain scoring, semantic similarity (TF‑IDF + Annoy), deterministic generative AI, and an enterprise ATS suite. No external black‑box APIs — I build my own deterministic systems. Just R/Shiny and a lot of late nights.”
+One semester in, I've built a 50,000‑line AI platform that makes predictions and being architected to deploy at the enterprise level. It uses multi‑brain scoring, semantic similarity (TF‑IDF + Annoy), deterministic generative AI, and an enterprise ATS suite. No external black‑box APIs — I build my own deterministic systems. Just R/Shiny and a lot of late nights.
 
 If you've built something from nothing, or you're curious how a former business owner learned to code enterprise software in 6 months, let's connect. I'm always happy to share what I've learned.
 
@@ -23,7 +23,7 @@ Time Series Analysis, Statistics, Data Wrangling, Exploratory Analysis, R, Table
 
 I find both Business and Technology fascinating and building a big bridge. The bridge that stakeholders need. I am not afraid to cold call, roll my sleeves up in deep coding, or make practical presentations to C-Suite. Data Science, Revenue Architecture, and Data Wrangling require a very T shaped professional. You must absolutely be able to look at an executive in the eyes and confidently share how your code will mitigate risk or maximize revenue. My interest in product ownership, development and sales, finance, and business acumen all cross together.
 
-I am a person that looks at a business and finds where there is leaking money. A person who builds the software to stop the leak, and a person knows how to package that software into a recurring revenue stream." 
+I am a person that looks at a business and finds where there is leaking money. A person who builds the software to stop the leak, and a person knows how to package that software into a recurring revenue stream.
 
 Every semester, I work on 1 scalable enterprise architecture framework. In the Fall, the plan is to build a Quant Finance Machine targeting a backtested statistical edge over 57% — no black-box APIs, just deterministic R and historical tick data. If you're building something that needs a profit-focused architect, let's talk.
 
